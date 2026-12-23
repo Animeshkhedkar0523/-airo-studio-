@@ -1,0 +1,1042 @@
+[
+{
+"id": "living-dining-kitchen-01-living-wide",
+"kind": "image",
+"w": 1440,
+"h": 810,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Living, dining, kitchen"
+},
+{
+"id": "living-dining-kitchen-02-dining-to-kitchen",
+"kind": "image",
+"w": 1440,
+"h": 810,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Living, dining, kitchen"
+},
+{
+"id": "living-dining-kitchen-03-kitchen",
+"kind": "image",
+"w": 1440,
+"h": 810,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Living, dining, kitchen"
+},
+{
+"id": "living-dining-kitchen-04-dining-lights",
+"kind": "image",
+"w": 1440,
+"h": 810,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Living, dining, kitchen"
+},
+{
+"id": "concrete-brass-bedroom-01-bed-wall",
+"kind": "image",
+"w": 1440,
+"h": 960,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio, posted with Champs Studio",
+"room": "Bedroom"
+},
+{
+"id": "concrete-brass-bedroom-02-art-wall-wardrobe",
+"kind": "image",
+"w": 1440,
+"h": 961,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio, posted with Champs Studio",
+"room": "Bedroom"
+},
+{
+"id": "dark-walnut-bedroom-01-bed-wall",
+"kind": "image",
+"w": 1440,
+"h": 960,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Bedroom"
+},
+{
+"id": "dark-walnut-bedroom-02-side-view",
+"kind": "image",
+"w": 1440,
+"h": 961,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Bedroom"
+},
+{
+"id": "arched-panel-bedroom-01-bed-wall",
+"kind": "image",
+"w": 1080,
+"h": 720,
+"sizes": [
+480,
+960,
+1080
+],
+"credit": "Airo Studio",
+"room": "Bedroom"
+},
+{
+"id": "arched-panel-bedroom-02-dresser-desk",
+"kind": "image",
+"w": 1079,
+"h": 720,
+"sizes": [
+480,
+960,
+1079
+],
+"credit": "Airo Studio",
+"room": "Bedroom"
+},
+{
+"id": "arched-panel-bedroom-03-wardrobe-bed",
+"kind": "image",
+"w": 1080,
+"h": 720,
+"sizes": [
+480,
+960,
+1080
+],
+"credit": "Airo Studio",
+"room": "Bedroom"
+},
+{
+"id": "balcony-lounge-01-balcony",
+"kind": "image",
+"w": 1244,
+"h": 1244,
+"sizes": [
+480,
+960,
+1244
+],
+"credit": "Airo Studio",
+"room": "Balcony"
+},
+{
+"id": "monochrome-foyer-01-foyer",
+"kind": "image",
+"w": 1440,
+"h": 810,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Foyer"
+},
+{
+"id": "villa-exterior-01-front",
+"kind": "image",
+"w": 1065,
+"h": 710,
+"sizes": [
+480,
+960,
+1065
+],
+"credit": "Airo Studio",
+"room": "Exterior"
+},
+{
+"id": "villa-exterior-02-corner",
+"kind": "image",
+"w": 1065,
+"h": 710,
+"sizes": [
+480,
+960,
+1065
+],
+"credit": "Airo Studio",
+"room": "Exterior"
+},
+{
+"id": "monochrome-office-01-lounge-workstations",
+"kind": "image",
+"w": 1280,
+"h": 853,
+"sizes": [
+480,
+960,
+1280
+],
+"credit": "Airo Studio",
+"room": "Office"
+},
+{
+"id": "evening-sofa-lounge-01-sofa-detail",
+"kind": "image",
+"w": 1440,
+"h": 1440,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio, posted with Arise Decor",
+"room": "Lounge"
+},
+{
+"id": "evening-sofa-lounge-02-sofa-tv-wall",
+"kind": "image",
+"w": 1440,
+"h": 1440,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio, posted with Arise Decor",
+"room": "Lounge"
+},
+{
+"id": "lunawada-house-01-site-aerial",
+"kind": "image",
+"w": 1440,
+"h": 1440,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Site in progress"
+},
+{
+"id": "cane-linen-bedroom-01-bed-front",
+"kind": "image",
+"w": 1974,
+"h": 2469,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio (watermarked)",
+"room": "Bedroom"
+},
+{
+"id": "cane-linen-bedroom-02-bedside",
+"kind": "image",
+"w": 1459,
+"h": 1826,
+"sizes": [
+480,
+960,
+1459
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio (watermarked)",
+"room": "Bedroom"
+},
+{
+"id": "cane-linen-bedroom-03-wardrobe-bed",
+"kind": "image",
+"w": 1643,
+"h": 2055,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio (watermarked)",
+"room": "Bedroom"
+},
+{
+"id": "cane-linen-bedroom-04-reading-chair",
+"kind": "image",
+"w": 1644,
+"h": 2057,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio (watermarked)",
+"room": "Bedroom"
+},
+{
+"id": "cane-linen-bedroom-05-bed-wardrobe",
+"kind": "image",
+"w": 2132,
+"h": 2667,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio (watermarked)",
+"room": "Bedroom"
+},
+{
+"id": "cane-linen-bedroom-06-wardrobe-wall",
+"kind": "image",
+"w": 2132,
+"h": 2667,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio (watermarked)",
+"room": "Bedroom"
+},
+{
+"id": "cane-linen-bedroom-07-bed-angle",
+"kind": "image",
+"w": 3095,
+"h": 3872,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio (watermarked)",
+"room": "Bedroom"
+},
+{
+"id": "cane-linen-bedroom-08-dresser-chair",
+"kind": "image",
+"w": 3095,
+"h": 3872,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio (watermarked)",
+"room": "Bedroom"
+},
+{
+"id": "blossom-sofa-cum-bed-room-01-bed-open",
+"kind": "image",
+"w": 1669,
+"h": 2086,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio (watermarked)",
+"room": "Bedroom"
+},
+{
+"id": "blossom-sofa-cum-bed-room-02-entry",
+"kind": "image",
+"w": 1669,
+"h": 2086,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio (watermarked)",
+"room": "Bedroom"
+},
+{
+"id": "blossom-sofa-cum-bed-room-03-window-side",
+"kind": "image",
+"w": 1669,
+"h": 2086,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio (watermarked)",
+"room": "Bedroom"
+},
+{
+"id": "blossom-sofa-cum-bed-room-04-dresser",
+"kind": "image",
+"w": 3098,
+"h": 3872,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio (watermarked)",
+"room": "Bedroom"
+},
+{
+"id": "blossom-sofa-cum-bed-room-05-tv-wall",
+"kind": "image",
+"w": 3098,
+"h": 3872,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio (watermarked)",
+"room": "Bedroom"
+},
+{
+"id": "blossom-sofa-cum-bed-room-06-sofa-closed",
+"kind": "image",
+"w": 2528,
+"h": 3160,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio (watermarked)",
+"room": "Bedroom"
+},
+{
+"id": "pink-kids-room-01-study-desk",
+"kind": "image",
+"w": 4000,
+"h": 4000,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio",
+"room": "Kids room"
+},
+{
+"id": "pink-kids-room-02-vanity",
+"kind": "image",
+"w": 4000,
+"h": 4000,
+"sizes": [
+480,
+960,
+1600
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio",
+"room": "Kids room"
+},
+{
+"id": "boss-cabin-01-cover-with-text",
+"kind": "image",
+"w": 1080,
+"h": 1350,
+"sizes": [
+480,
+960,
+1080
+],
+"credit": "Architect: Airo Studio. Decor and photo: Arise Decor",
+"room": "Office"
+},
+{
+"id": "boss-cabin-02-meeting-table",
+"kind": "image",
+"w": 1080,
+"h": 1350,
+"sizes": [
+480,
+960,
+1080
+],
+"credit": "Architect: Airo Studio. Decor and photo: Arise Decor",
+"room": "Office"
+},
+{
+"id": "boss-cabin-03-window-side",
+"kind": "image",
+"w": 1057,
+"h": 1321,
+"sizes": [
+480,
+960,
+1057
+],
+"credit": "Architect: Airo Studio. Decor and photo: Arise Decor",
+"room": "Office"
+},
+{
+"id": "boss-cabin-04-sofa",
+"kind": "image",
+"w": 1080,
+"h": 1350,
+"sizes": [
+480,
+960,
+1080
+],
+"credit": "Architect: Airo Studio. Decor and photo: Arise Decor",
+"room": "Office"
+},
+{
+"id": "boss-cabin-05-table-wide",
+"kind": "image",
+"w": 1080,
+"h": 1350,
+"sizes": [
+480,
+960,
+1080
+],
+"credit": "Architect: Airo Studio. Decor and photo: Arise Decor",
+"room": "Office"
+},
+{
+"id": "directors-office-01-wide",
+"kind": "image",
+"w": 1215,
+"h": 1620,
+"sizes": [
+480,
+960,
+1215
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "directors-office-02-desk",
+"kind": "image",
+"w": 1215,
+"h": 1620,
+"sizes": [
+480,
+960,
+1215
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "directors-office-03-desk-side",
+"kind": "image",
+"w": 1216,
+"h": 1621,
+"sizes": [
+480,
+960,
+1216
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "directors-office-04-desk-tv-wall",
+"kind": "image",
+"w": 1216,
+"h": 1621,
+"sizes": [
+480,
+960,
+1216
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "directors-office-05-chairs",
+"kind": "image",
+"w": 1215,
+"h": 1620,
+"sizes": [
+480,
+960,
+1215
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "directors-office-06-display-shelf",
+"kind": "image",
+"w": 1216,
+"h": 1621,
+"sizes": [
+480,
+960,
+1216
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "airo-studio-office-01-reception",
+"kind": "image",
+"w": 1215,
+"h": 1620,
+"sizes": [
+480,
+960,
+1215
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "airo-studio-office-02-curtain-window",
+"kind": "image",
+"w": 1215,
+"h": 1620,
+"sizes": [
+480,
+960,
+1215
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "airo-studio-office-03-floor-plan-screen",
+"kind": "image",
+"w": 1179,
+"h": 1572,
+"sizes": [
+480,
+960,
+1179
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "airo-studio-office-04-quote-wall",
+"kind": "image",
+"w": 1179,
+"h": 1572,
+"sizes": [
+480,
+960,
+1179
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "airo-studio-office-05-window-seat",
+"kind": "image",
+"w": 1215,
+"h": 1620,
+"sizes": [
+480,
+960,
+1215
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "red-lounge-chairs-01-person-wide",
+"kind": "image",
+"w": 1215,
+"h": 1620,
+"sizes": [
+480,
+960,
+1215
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "red-lounge-chairs-02-person-close",
+"kind": "image",
+"w": 1215,
+"h": 1620,
+"sizes": [
+480,
+960,
+1215
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "red-lounge-chairs-03-chair",
+"kind": "image",
+"w": 1215,
+"h": 1620,
+"sizes": [
+480,
+960,
+1215
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "dining-table-01-table-front",
+"kind": "image",
+"w": 1440,
+"h": 1920,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Dining"
+},
+{
+"id": "dining-table-02-chair-detail",
+"kind": "image",
+"w": 1215,
+"h": 1620,
+"sizes": [
+480,
+960,
+1215
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Dining"
+},
+{
+"id": "dining-table-03-table-side",
+"kind": "image",
+"w": 1215,
+"h": 1620,
+"sizes": [
+480,
+960,
+1215
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Dining"
+},
+{
+"id": "dining-table-04-table-top",
+"kind": "image",
+"w": 1215,
+"h": 1620,
+"sizes": [
+480,
+960,
+1215
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Dining"
+},
+{
+"id": "office-sofas-01-grey-sofa",
+"kind": "image",
+"w": 1440,
+"h": 1920,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "office-sofas-02-cream-sofa",
+"kind": "image",
+"w": 1216,
+"h": 1621,
+"sizes": [
+480,
+960,
+1216
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "office-sofas-03-two-tone-sofa",
+"kind": "image",
+"w": 1440,
+"h": 1920,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "office-sofas-04-curved-sofa",
+"kind": "image",
+"w": 1440,
+"h": 1920,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "office-chairs-01-row",
+"kind": "image",
+"w": 1216,
+"h": 1621,
+"sizes": [
+480,
+960,
+1216
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "office-chairs-02-detail",
+"kind": "image",
+"w": 1215,
+"h": 1620,
+"sizes": [
+480,
+960,
+1215
+],
+"credit": "Photo: Arise Decor, posted with Airo Studio",
+"room": "Office"
+},
+{
+"id": "studio-site-cutting-with-text",
+"kind": "image",
+"w": 1350,
+"h": 1688,
+"sizes": [
+480,
+960,
+1350
+],
+"credit": "Airo Studio",
+"room": "Site"
+},
+{
+"id": "studio-site-ceiling-work",
+"kind": "image",
+"w": 1290,
+"h": 1290,
+"sizes": [
+480,
+960,
+1290
+],
+"credit": "Airo Studio",
+"room": "Site"
+},
+{
+"id": "studio-plans-and-renders",
+"kind": "image",
+"w": 1334,
+"h": 1215,
+"sizes": [
+480,
+960,
+1334
+],
+"credit": "Airo Studio",
+"room": "Studio"
+},
+{
+"id": "studio-wall-art-blocks",
+"kind": "image",
+"w": 1440,
+"h": 1440,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Detail"
+},
+{
+"id": "studio-studio-quote-wall",
+"kind": "image",
+"w": 1440,
+"h": 1440,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Studio"
+},
+{
+"id": "studio-airo-carved-door-detail",
+"kind": "image",
+"w": 1440,
+"h": 1636,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Studio"
+},
+{
+"id": "studio-airo-door-corridor-1",
+"kind": "image",
+"w": 1440,
+"h": 1800,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Studio"
+},
+{
+"id": "studio-airo-door-corridor-2",
+"kind": "image",
+"w": 1440,
+"h": 1800,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Studio"
+},
+{
+"id": "studio-airo-door-corridor-3",
+"kind": "image",
+"w": 1440,
+"h": 1800,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Studio"
+},
+{
+"id": "studio-udaan-wall-person",
+"kind": "image",
+"w": 1440,
+"h": 1440,
+"sizes": [
+480,
+960,
+1440
+],
+"credit": "Airo Studio",
+"room": "Office"
+},
+{
+"id": "video-bedroom-walkthrough",
+"kind": "video",
+"w": 360,
+"h": 640,
+"sizes": [
+360
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio",
+"room": "Video"
+},
+{
+"id": "video-material-selection-visit",
+"kind": "video",
+"w": 360,
+"h": 640,
+"sizes": [
+360
+],
+"credit": "Airo Studio (shows clients)",
+"room": "Video"
+},
+{
+"id": "video-studio-glass-door",
+"kind": "video",
+"w": 361,
+"h": 640,
+"sizes": [
+361
+],
+"credit": "Airo Studio",
+"room": "Video"
+},
+{
+"id": "video-airo-studio-office-tour",
+"kind": "video",
+"w": 360,
+"h": 640,
+"sizes": [
+360
+],
+"credit": "Arise Decor for Airo Studio",
+"room": "Video"
+},
+{
+"id": "video-directors-office-tour",
+"kind": "video",
+"w": 360,
+"h": 640,
+"sizes": [
+360
+],
+"credit": "Arise Decor x Airo Studio",
+"room": "Video"
+},
+{
+"id": "video-home-decor-montage",
+"kind": "video",
+"w": 360,
+"h": 640,
+"sizes": [
+360
+],
+"credit": "Arise Decor (branded)",
+"room": "Video"
+},
+{
+"id": "video-hero-loop",
+"kind": "video",
+"w": 720,
+"h": 1280,
+"sizes": [
+480,
+720
+],
+"credit": "Design: Airo Studio. 3D: Champs Studio",
+"room": "Video"
+}
+]
